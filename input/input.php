@@ -34,5 +34,5 @@ if ($conn->query($sql) === TRUE) {
 //tutup koneksi
 $conn->close();     
 
-header ("Location: ../index.php")
+header ("Location: ../index.php?status=sukses")
 ?>
